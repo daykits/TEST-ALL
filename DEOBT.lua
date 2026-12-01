@@ -360,7 +360,7 @@ end
 -- BẮT ĐẦU GỌI HÀM VÀ TẠO CÁC TABS (HUB TỔNG HỢP)
 -- ===================================================================== --
 local Hub = NightZ.CreateWindow({
-    Title    = "SCRIPT HUB",
+    Title    = "DAYKITS",
     SubTitle = "Z  T O N G  H O P",
     Owner    = "daykits",
     Version  = "v2.0.0",
