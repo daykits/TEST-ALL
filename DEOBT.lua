@@ -380,6 +380,7 @@ local SCRIPT_LIST = {
     { name = "banana", desc = "Fruit farm, raid", icon = "crown", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykits_banana.lua" },
     { name = "winnex hub", desc = "Sea events, race v4", icon = "globe", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/winnex_hub" },
     { name = "VAPE HUB", desc = "AUTO BOUNTY", icon = "globe", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/auto_bounty_BF.lua" },
+    { name = "redz hub", desc = "menu redz", icon = "globe", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/redz.lua" },
     { name = "daykits kaitun", desc = "KAITUN LEVER,AUTO CDK", icon = "globe", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/daykits-kaitun.lua" },
     { name = "bacon hub", desc = "Auto quest, daily rewards", icon = "tag", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/bacon.hub" },
     { name = "night hop", desc = "Boss hop, auto hop", icon = "eye", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/hopboss.lua" },
