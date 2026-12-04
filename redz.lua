@@ -1,10 +1,8 @@
--- discord.gg/syncrypt
-
 loadstring(game:HttpGet("https://raw.githubusercontent.com/scriptpastebin/Blox-Fruits/refs/heads/main/core.luau"))()
 
 local v1 = loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruitsnokey/Redz/refs/heads/main/Redz/ui.luau"))():MakeWindow({
 	Title = "Redz Hub : Blox Fruits",
-	SubTitle = " ",
+	SubTitle = "by daykits",
 	SaveFolder = "oknaiget.json"
 })
 
