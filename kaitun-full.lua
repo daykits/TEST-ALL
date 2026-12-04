@@ -31,4 +31,4 @@ local DefaultConfig = {
   WebhookUrl = "",
   WebhookIntervalMinutes = 5
 }
-loadstring(game:HttpGet(""))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/daykits/IdkQqw-Project-Open-Z-source/refs/heads/main/kaitun-opensore.lua"))()
