@@ -385,7 +385,7 @@ local SCRIPT_LIST = {
     { name = "zen hub", desc = "gen z", icon = "globe", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/zen-hub.lua" },
     { name = "daykits kaitun", desc = "KAITUN LEVER,AUTO CDK", icon = "globe", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/daykits-kaitun.lua" },
     { name = "bacon hub", desc = "Auto quest, daily rewards", icon = "tag", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/bacon.hub" },
-    { name = "night hop", desc = "Boss hop, auto hop", icon = "eye", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/hopboss.lua" },
+    { name = "night hop", desc = "Boss hop, auto hop", icon = "eye", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/sua-file-loi.lua" },
 }
 
 local running = false
