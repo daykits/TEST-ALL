@@ -12631,7 +12631,7 @@ if v3 then
 		v60.Icon = "rbxassetid://117874257607161"
 		v60.IconThemed = true
 		v60.IconSize = 40
-		v60.Author = "By @_luongminhnghia | discord.gg/NightHub"
+		v60.Author = "By langthanhdat | https://discord.gg/95dq46Sa7"
 		v60.Folder = "NightHubHopBoss"
 		v60.Size = UDim2.new(0, 500, 0, 460)
 		v60.Transparent = true
