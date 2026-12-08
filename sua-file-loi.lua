@@ -12627,12 +12627,12 @@ if v3 then
 			str = v57
 		end
 
-		v60.Title = "Night Hub Hop Boss " .. v61 .. " " .. (str or "[FREE]")
-		v60.Icon = "rbxassetid://117874257607161"
+		v60.Title = "daykits hub " .. v61 .. " " .. (str or "[FREE]")
+		v60.Icon = "rbxassetid://98702882919451"
 		v60.IconThemed = true
 		v60.IconSize = 40
-		v60.Author = "By langthanhdat | https://discord.gg/95dq46Sa7"
-		v60.Folder = "NightHubHopBoss"
+		v60.Author = "By langthanhdat | github.com/daykits"
+		v60.Folder = "daykits-HopBoss"
 		v60.Size = UDim2.new(0, 500, 0, 460)
 		v60.Transparent = true
 		v60.Theme = "Dark"
