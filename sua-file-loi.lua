@@ -2413,9 +2413,9 @@ if v3 then
 		-- ================================================================
 		local MY_KEYS = {
 			["VIP-2024"]        = true,
-			["TESTER-ABC"]      = true,
-			["NIGHT-PRO-XYZ"]   = true,
-			["KEY-CUA-BAN-001"] = true,
+			["LANG-THANH-DAT"]      = true,
+			["MQUANCHEP-STORE"]   = true,
+			["DAYKITS-VIP"] = true,
 			-- Thêm key của bạn vào đây theo format ["KEY"] = true,
 		}
 
