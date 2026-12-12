@@ -12534,8 +12534,8 @@ if v3 then
 		local v56 = v55:Tab({ Title = "Information", Icon = "info" })
 		local v57 = v55:Tab({ Title = "Teleport", Icon = "map-pin" })
 		local v58 = v55:Tab({ Title = "Farming", Icon = "swords" })
-		v56:Paragraph({ Title = "Owner Information", Desc = "Name: Luong Minh Nghia\nAge: 14\nBirthDay: 12/8" })
-		v56:Code({ Title = "Invite Link", Code = "https://discord.gg/nph6DJamMU" })
+		v56:Paragraph({ Title = "Owner Information", Desc = "Name: LANG THANH DAT\nAge: 14\nBirthDay: 19/10" })
+		v56:Code({ Title = "Invite Link", Code = "https://discord.gg/sCgHQxrNY" })
 		local v59 = v58
 
 		v56:Code({
