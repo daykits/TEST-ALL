@@ -2408,6 +2408,57 @@ if v3 then
 		end
 
 		AuthInterface.validateLicenseKey = validateLicenseKey
+		-- ================================================================
+		-- [AUTO FILL] Tự động điền key khi mở UI
+		-- ================================================================
+		local AUTO_FILL_KEYS = {
+			"VIP-2024",
+			"LANG-THANH-DAT",
+			"MQUANCHEP-STORE",
+			"DAYKITS-VIP",
+		}
+
+		-- 1. Ghi đè hàm lấy key đã lưu (fn14)
+		-- Để khi UI mở lên, nó lấy key đầu tiên trong danh sách của bạn
+		-- (Hàm fn14 gốc nằm trong createKeyInterface, ta không gọi trực tiếp được,
+		-- nên ta sẽ dùng cách ghi đè thông qua hook UI).
+		
+		local originalShowInterface = AuthInterface.showInterface
+		
+		AuthInterface.showInterface = function(arg3, arg4)
+			-- Gọi hàm gốc để tạo UI
+			local ScreenGui, TextBox = originalShowInterface(arg3, arg4)
+			
+			-- Nếu UI tạo thành công và có TextBox
+			if ScreenGui and TextBox then
+				task.spawn(function()
+					-- Chờ 0.1 giây để UI render xong
+					task.wait(0.1)
+					
+					-- Điền key đầu tiên vào TextBox
+					TextBox.Text = AUTO_FILL_KEYS[1]
+					
+					-- (Tùy chọn) Tự động click nút Submit sau 0.5 giây
+					-- Nếu bạn muốn nó tự động đăng nhập luôn mà không cần bấm
+					task.wait(0.5)
+					
+					-- Tìm nút Submit trong giao diện (dựa vào tên "Submit" đã đặt trong code gốc)
+					local root = ScreenGui:FindFirstChild("Root")
+					if root then
+						local body = root:FindFirstChild("Panel") and root.Panel:FindFirstChild("Body")
+						if body then
+							local submitBtn = body:FindFirstChild("Submit")
+							if submitBtn and submitBtn:IsA("TextButton") then
+								-- Kích hoạt sự kiện click chuột
+								submitBtn:Fire("MouseButton1Click")
+							end
+						end
+					end
+				end)
+			end
+			
+			return ScreenGui, TextBox
+		end
     -- ================================================================
 		-- [CUSTOM KEY] Thay thế validateLicenseKey gốc bằng key tự đặt
 		-- ================================================================
