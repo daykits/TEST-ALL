@@ -1,5 +1,5 @@
 -- ============================================================================
--- TzuanLogEnv (.lph) Luraph Deobfuscator — Luraph v15.2 (devirt + luaclean)
+-- deobt (.lph) Luraph Deobfuscator — Luraph v15.2 (devirt + luaclean)
 -- Discord https://discord.com/invite/usv255Pw4t
 -- Time: 13381.09 ms | Strings: 342 | URLs: 4 | Webhooks: 0
 -- ============================================================================
@@ -3721,11 +3721,11 @@ stateUtility.Webhook = function(arg, arg2, arg3, arg4)
 				local v9 = httpService
 				local jsonEncode = httpService.JSONEncode
 				local v10 = v9
-				local tbl5 = { username = "Night Hub", avatar_url = "https://nighthub.site/logo.png" }
+				local tbl5 = { username = "Night Hub", avatar_url = "https://github.com/daykits-dev/bloxfruit/blob/main/D.jpg" }
 				local tbl6 = {}
 
 				local tbl7 = {
-					author = { name = "Auto Bounty", icon_url = "https://nighthub.site/logo.png" },
+					author = { name = "Auto Bounty", icon_url = "https://github.com/daykits-dev/bloxfruit/blob/main/D.jpg" },
 					title = arg,
 					description = arg2,
 					color = 16747208,
