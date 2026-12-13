@@ -2552,7 +2552,7 @@ if v3 then
 		while not flag do
 			game:GetService("StarterGui"):SetCore(
 				"SendNotification",
-				{ Title = "Night Hub", Text = "Auth Success! Waiting load script...", Duration = 5 }
+				{ Title = "daykits hub", Text = "Auth Success! đang tải script...", Duration = 5 }
 			)
 			flag = true
 		end
@@ -2577,7 +2577,7 @@ if v3 then
 		FullMoon = "9709149431",
 		NearMoon = "9709149052",
 		Base = "https://nighthub.site",
-		UiUrl = "https://nighthub.site/windui.lua",
+		UiUrl = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/windui-hop.lua",
 		KeyFile = "NightHub/tester-key.txt",
 		ConfigFolder = "Night Hub Hop Rewrite",
 		BlacklistFile = "BlacklistJobId.json",
@@ -2785,7 +2785,7 @@ if v3 then
 	local v24 = bit32.lshift(v23, 16)
 	reasons.clock = "Đang đồng bộ giờ, thử lại"
 	reasons.sig = "Script cũ, tải lại bản mới"
-	reasons.premium = "Server mới, bản Free đợi 10s (Premium vào ngay)"
+	reasons.premium = "anh em đợi tí nhé"
 	reasons.full = "Server đã đầy"
 	tbl20.Reasons = reasons
 
