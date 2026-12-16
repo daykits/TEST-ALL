@@ -381,6 +381,7 @@ local SCRIPT_LIST = {
     { name = "winnex hub", desc = "Sea events, race v4", icon = "globe", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/winnex_hub" },
     { name = "VAPE HUB", desc = "AUTO BOUNTY", icon = "globe", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/auto_bounty_BF.lua" },
     { name = "redz hub", desc = "menu redz", icon = "globe", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/redz.lua" },
+    { name = "KAITUN V4", desc = "AUTO UP V4", icon = "globe", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/test-kaitunV4.lua" },
     { name = "NIGHT hub Z", desc = "menu night", icon = "globe", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/nighthub.lua" },
     { name = "moon hub V2", desc = "menu moon v2", icon = "globe", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/moon-primeV2.lua" },
     { name = "quantum hub", desc = "premium nokey", icon = "globe", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/quantum-premium.lua" },
