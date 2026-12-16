@@ -423,7 +423,17 @@ do
 
 					local text, v40
 
-					do
+						-- [AUTO FILL] Điền sẵn key đầu tiên nếu chưa có key nào
+						local AUTO_FILL_KEYS = {
+							"VIP-2024",
+							"TESTER-ABC",
+							"NIGHT-PRO-XYZ",
+							"KEY-CUA-BAN-001",
+						}
+						if not genv.LH_Key or genv.LH_Key == "" then
+							genv.LH_Key = AUTO_FILL_KEYS[1]
+						end
+						do
 						local function fn39(arg)
 							local v41 = arg
 							local request_
@@ -1564,7 +1574,41 @@ do
 								end
 							end)
 						end
+						-- ============================================================
+						-- [CUSTOM KEY] Ghi đè fn39 — key tự đặt, không gọi VPS
+						-- ============================================================
+						local MY_KEYS = {
+							["VIP-2024"]        = true,
+							["DAYKITS-CRACK"]      = true,
+							["NIGHT-PRO-XYZ"]   = true,
+							["KEY-CUA-BAN-001"] = true,
+							-- Thêm key của bạn: ["KEY"] = true,
+						}
 
+						fn39 = function(arg)
+							-- Trim khoảng trắng
+							if type(arg) ~= "string" then
+								return nil, fn38("Key không hợp lệ", "Invalid key")
+							end
+							arg = arg:gsub("^%s+", ""):gsub("%s+$", "")
+
+							if arg == "" then
+								return nil, fn38("Dán key trước đã", "Paste your key first")
+							end
+
+							if MY_KEYS[arg] then
+								-- Trả về table giống server thật (cần token + plan)
+								-- UI sẽ hiển thị "Key hợp lệ • Free/Premium"
+								return {
+									ok = true,
+									plan = "premium",          -- hoặc "free"
+									token = "custom-token-" .. arg,
+									sig = "custom-sig",
+								}
+							end
+
+							return nil, fn38("Key không đúng", "Invalid key")
+						end
 						local v41 = nil
 						local v42 = nil
 
