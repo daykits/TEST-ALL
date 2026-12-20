@@ -76,7 +76,7 @@ if v3 then
   local v4 = n + 3382471732
 	local v5 = { Finished = true, Valid = true }
   
-  print("Auth Success! Waiting load script...")
+  	print("thành công! đang tải script...")
 	print("[Authenticate]", "Whitelisted!")
 
 	pcall(function()
@@ -85,7 +85,7 @@ if v3 then
 		while not flag do
 			game:GetService("StarterGui"):SetCore(
 				"SendNotification",
-				{ Title = "Night Hub", Text = "Auth Success! Waiting load script...", Duration = 5 }
+				{ Title = "daykits Hub", Text = "Auth Success! đang tải script...", Duration = 5 }
 			)
 			flag = true
 		end
@@ -10057,7 +10057,7 @@ if v3 then
 		local v56 = v55:Tab({ Title = "Information", Icon = "info" })
 		local v57 = v55:Tab({ Title = "Teleport", Icon = "map-pin" })
 		local v58 = v55:Tab({ Title = "Farming", Icon = "swords" })
-		v56:Paragraph({ Title = "Owner Information", Desc = "Name: lang thanh dat\nAge: 14\nBirthDay: 12/8" })
+		v56:Paragraph({ Title = "Owner Information", Desc = "Name: lang thanh dat\nAge: 14\nBirthDay: 19/10" })
 		v56:Code({ Title = "Invite Link", Code = "https://discord.gg/" })
 		local v59 = v58
 
