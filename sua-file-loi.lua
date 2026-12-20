@@ -110,12 +110,12 @@ if v3 then
 		FullMoon = "9709149431",
 		NearMoon = "9709149052",
 		Base = "https://nighthub.site",
-		UiUrl = "https://nighthub.site/windui.lua",
+		UiUrl = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/windui-hop.lua",
 		KeyFile = "NightHub/tester-key.txt",
 		ConfigFolder = "Night Hub Hop Rewrite",
 		BlacklistFile = "BlacklistJobId.json",
 		BlacklistLimit = 200,
-		NotifyIcon = "rbxassetid://81832031961382",
+		NotifyIcon = "rbxassetid://131206753262203",
 		AttackRange = 120,
 		TweenSpeed = 300,
 		BoatSpeed = 350,
@@ -10057,8 +10057,8 @@ if v3 then
 		local v56 = v55:Tab({ Title = "Information", Icon = "info" })
 		local v57 = v55:Tab({ Title = "Teleport", Icon = "map-pin" })
 		local v58 = v55:Tab({ Title = "Farming", Icon = "swords" })
-		v56:Paragraph({ Title = "Owner Information", Desc = "Name: Luong Minh Nghia\nAge: 14\nBirthDay: 12/8" })
-		v56:Code({ Title = "Invite Link", Code = "https://discord.gg/nph6DJamMU" })
+		v56:Paragraph({ Title = "Owner Information", Desc = "Name: lang thanh dat\nAge: 14\nBirthDay: 12/8" })
+		v56:Code({ Title = "Invite Link", Code = "https://discord.gg/" })
 		local v59 = v58
 
 		v56:Code({
@@ -10201,11 +10201,11 @@ if v3 then
 			str = v57
 		end
 
-		v60.Title = "Night Hub Hop Boss " .. v61 .. " " .. (str or "[FREE]")
-		v60.Icon = "rbxassetid://117874257607161"
+		v60.Title = "DAYKITS Hop Boss " .. v61 .. " " .. (str or "[FREE]")
+		v60.Icon = "rbxassetid://131206753262203"
 		v60.IconThemed = true
 		v60.IconSize = 40
-		v60.Author = "By @_luongminhnghia | discord.gg/NightHub"
+		v60.Author = "By LANGTHANHDAT | https://discord.gg/WRfc2vpcF"
 		v60.Folder = "NightHubHopBoss"
 		v60.Size = UDim2.new(0, 500, 0, 460)
 		v60.Transparent = true
