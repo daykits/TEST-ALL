@@ -381,7 +381,8 @@ local SCRIPT_LIST = {
     { name = "winnex hub", desc = "Sea events, race v4", icon = "globe", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/winnex_hub" },
     { name = "VAPE HUB", desc = "AUTO BOUNTY", icon = "globe", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/auto_bounty_BF.lua" },
     { name = "redz hub", desc = "menu redz", icon = "globe", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/redz.lua" },
-    { name = "gra hub", desc = "auto bounty", icon = "globe", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/gravity-autobounty.lua" },
+    { name = "teddy hub", desc = "crack teddy", icon = "globe", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/tedy-deobf.lua" },
+    { name = "daykits hub", desc = "auto bounty", icon = "globe", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/gravity-autobounty.lua" },
     { name = "DEOBT hub", desc = "MENU REDZ BNN", icon = "globe", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/deobt-hub.lua" },
     { name = "shin hub", desc = "menu doc la", icon = "globe", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/shin-hub.lua" },
     { name = "KAITUN V4", desc = "AUTO UP V4", icon = "globe", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/test-kaitunV4.lua" },
@@ -391,7 +392,7 @@ local SCRIPT_LIST = {
     { name = "zen hub", desc = "gen z", icon = "globe", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/zen-hub.lua" },
     { name = "daykits kaitun", desc = "KAITUN LEVER,AUTO CDK", icon = "globe", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/daykits-kaitun.lua" },
     { name = "bacon hub", desc = "Auto quest, daily rewards", icon = "tag", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/bacon.hub" },
-    { name = "night hop", desc = "Boss hop, auto hop", icon = "eye", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/sua-file-loi.lua" },
+    { name = "daykits hop", desc = "Boss hop, auto hop", icon = "eye", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/sua-file-loi.lua" },
 }
 
 local running = false
