@@ -380,6 +380,7 @@ local SCRIPT_LIST = {
     { name = "banana", desc = "Fruit farm, raid", icon = "crown", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykits_banana.lua" },
     { name = "winnex hub", desc = "Sea events, race v4", icon = "globe", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/winnex_hub" },
     { name = "realkid hub", desc = "ALL BUG", icon = "globe", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/realkid-bf.lua" },
+    { name = "chilli hub", desc = "support 5 game", icon = "globe", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/chilli.lua" },
     { name = "VAPE HUB", desc = "AUTO BOUNTY", icon = "globe", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/auto_bounty_BF.lua" },
     { name = "redz hub", desc = "menu redz", icon = "globe", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/redz.lua" },
     { name = "realkid hop", desc = "menu hop", icon = "globe", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/realkid-hop.lua" },
