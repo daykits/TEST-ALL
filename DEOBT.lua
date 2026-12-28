@@ -384,7 +384,8 @@ local SCRIPT_LIST = {
     { name = "chilli hub", desc = "support 5 game", icon = "globe", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/chilli.lua" },
     { name = "t rex hub", desc = "KAITUN", icon = "globe", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/trex-kaitun.lua" },
     { name = "VAPE HUB", desc = "AUTO BOUNTY", icon = "globe", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/auto_bounty_BF.lua" },
-    { name = "redz hub", desc = "menu redz", icon = "globe", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/redz.lua" },
+    { name = "redz hub", desc = "menu redz", icon = "globe", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/redz.lua" }
+    { name = "lociuos hub", desc = "menu find fruit", icon = "globe", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/locious-findfruit.lua" },
     { name = "realkid hop", desc = "menu hop", icon = "globe", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/realkid-hop.lua" },
     { name = "teddy hop", desc = "hop crack", icon = "globe", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/teddy-hop.lua" },
     { name = "teddy hub", desc = "crack teddy", icon = "globe", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/tedy-deobf.lua" },
