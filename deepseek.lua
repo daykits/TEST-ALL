@@ -1,4 +1,4 @@
--- Topi Hub Script List UI (Lua / Roblox Executor)
+-- JVC Hub Script List UI (Lua / Roblox Executor)
 -- Nhấn thẻ = tải raw link + chạy luôn (loadstring)
 -- Có nút Copy script trên từng thẻ
 
@@ -8,9 +8,9 @@ local CoreGui = game:GetService("CoreGui")
 
 -- ===== DANH SÁCH SCRIPT =====
 local scripts = {
-    { name = "topi hub",       desc = "Auto farm, ESP, teleport",      icon = "🌐", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykitstopi.lua" },
-    { name = "moon prime",     desc = "Combat, aimbot, visuals",       icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/moon-prime.lua" },
-    { name = "banana",         desc = "Fruit farm, raid",              icon = "🌐", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykits_banana.lua" },
+    { name = "topi hub",       desc = "Auto farm, ESP, teleport",      icon = "⚔️", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykitstopi.lua" },
+    { name = "moon prime",     desc = "Combat, aimbot, visuals",       icon = "⚡", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/moon-prime.lua" },
+    { name = "banana",         desc = "Fruit farm, raid",              icon = "👑", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykits_banana.lua" },
     { name = "winnex hub",     desc = "Sea events, race v4",           icon = "🌐", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/winnex_hub" },
     { name = "noen teddy",     desc = "50 bug",                        icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/teddy-noen.lua" },
     { name = "rjs hub",        desc = "auto levi",                     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/rjs-levi.lua" },
@@ -32,12 +32,12 @@ local scripts = {
     { name = "quantum hub",    desc = "premium nokey",                 icon = "🌐", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/quantum-premium.lua" },
     { name = "zen hub",        desc = "gen z",                         icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/zen-hub.lua" },
     { name = "daykits kaitun", desc = "KAITUN LEVER,AUTO CDK",         icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/daykits-kaitun.lua" },
-    { name = "bacon hub",      desc = "Auto quest, daily rewards",     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/bacon.hub" },
+    { name = "bacon hub",      desc = "Auto quest, daily rewards",     icon = "🏷️", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/bacon.hub" },
     { name = "daykits hop",    desc = "Boss hop, auto hop",            icon = "👁️", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/sua-file-loi.lua" },
 }
 
 -- ===== XÓA UI CŨ =====
-local old = CoreGui:FindFirstChild("TopiHubUI")
+local old = CoreGui:FindFirstChild("JVCHubUI")
 if old then old:Destroy() end
 
 -- ===== GUI =====
@@ -72,7 +72,7 @@ local Title = Instance.new("TextLabel")
 Title.Size = UDim2.new(1, -100, 0, 56)
 Title.Position = UDim2.new(0, 20, 0, 0)
 Title.BackgroundTransparency = 1
-Title.Text = "JVC Scripts"
+Title.Text = "JVC Hub Scripts"
 Title.TextColor3 = Color3.fromRGB(110, 231, 183)
 Title.Font = Enum.Font.GothamBold
 Title.TextSize = 20
@@ -480,4 +480,4 @@ UserInputService.InputBegan:Connect(function(input, processed)
     end
 end)
 
-showToast("daykitsjvc Hub đã sẵn sàng ✓")
+showToast("JVC Hub đã sẵn sàng ✓")
