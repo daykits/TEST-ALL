@@ -1,8 +1,8 @@
 -- Topi Hub Script List UI (Lua / Roblox Executor)
--- Dùng: game:HttpGet để tải, setclipboard để copy
+-- Nhấn thẻ = tải raw link + chạy luôn (loadstring)
+-- Có nút Copy script trên từng thẻ
 
 local Players = game:GetService("Players")
-local TweenService = game:GetService("TweenService")
 local UserInputService = game:GetService("UserInputService")
 local CoreGui = game:GetService("CoreGui")
 
@@ -10,7 +10,7 @@ local CoreGui = game:GetService("CoreGui")
 local scripts = {
     { name = "topi hub",       desc = "Auto farm, ESP, teleport",      icon = "🌐", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykitstopi.lua" },
     { name = "moon prime",     desc = "Combat, aimbot, visuals",       icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/moon-prime.lua" },
-    { name = "banana",         desc = "Fruit farm, raid",              icon = "👑", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykits_banana.lua" },
+    { name = "banana",         desc = "Fruit farm, raid",              icon = "🌐", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykits_banana.lua" },
     { name = "winnex hub",     desc = "Sea events, race v4",           icon = "🌐", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/winnex_hub" },
     { name = "noen teddy",     desc = "50 bug",                        icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/teddy-noen.lua" },
     { name = "rjs hub",        desc = "auto levi",                     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/rjs-levi.lua" },
@@ -20,8 +20,8 @@ local scripts = {
     { name = "VAPE HUB",       desc = "AUTO BOUNTY",                   icon = "🌐", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/auto_bounty_BF.lua" },
     { name = "redz hub",       desc = "menu redz",                     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/redz.lua" },
     { name = "lociuos hub",    desc = "menu find fruit",               icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/locious-findfruit.lua" },
-    { name = "realkid hop",    desc = "menu hop",                      icon = "👁️", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/realkid-hop.lua" },
-    { name = "teddy hop",      desc = "hop crack",                     icon = "👁️", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/teddy-hop.lua" },
+    { name = "realkid hop",    desc = "menu hop",                      icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/realkid-hop.lua" },
+    { name = "teddy hop",      desc = "hop crack",                     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/teddy-hop.lua" },
     { name = "teddy hub",      desc = "crack teddy",                   icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/tedy-deobf.lua" },
     { name = "daykits hub",    desc = "auto bounty",                   icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/gravity-autobounty.lua" },
     { name = "DEOBT hub",      desc = "MENU REDZ BNN",                 icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/deobt-hub.lua" },
@@ -36,19 +36,18 @@ local scripts = {
     { name = "daykits hop",    desc = "Boss hop, auto hop",            icon = "👁️", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/sua-file-loi.lua" },
 }
 
--- ===== XÓA UI CŨ NẾU CÓ =====
+-- ===== XÓA UI CŨ =====
 local old = CoreGui:FindFirstChild("TopiHubUI")
 if old then old:Destroy() end
 
--- ===== TẠO GUI =====
+-- ===== GUI =====
 local ScreenGui = Instance.new("ScreenGui")
-ScreenGui.Name = "TopiHubUI"
+ScreenGui.Name = "JVCHubUI"
 ScreenGui.ResetOnSpawn = false
 ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 ScreenGui.Parent = CoreGui
 
 local Main = Instance.new("Frame")
-Main.Name = "Main"
 Main.Size = UDim2.new(0, 620, 0, 460)
 Main.Position = UDim2.new(0.5, -310, 0.5, -230)
 Main.BackgroundColor3 = Color3.fromRGB(15, 17, 23)
@@ -56,10 +55,7 @@ Main.BorderSizePixel = 0
 Main.Active = true
 Main.Draggable = true
 Main.Parent = ScreenGui
-
-local MainCorner = Instance.new("UICorner")
-MainCorner.CornerRadius = UDim.new(0, 14)
-MainCorner.Parent = Main
+Instance.new("UICorner", Main).CornerRadius = UDim.new(0, 14)
 
 local MainStroke = Instance.new("UIStroke")
 MainStroke.Color = Color3.fromRGB(42, 47, 61)
@@ -76,7 +72,7 @@ local Title = Instance.new("TextLabel")
 Title.Size = UDim2.new(1, -100, 0, 56)
 Title.Position = UDim2.new(0, 20, 0, 0)
 Title.BackgroundTransparency = 1
-Title.Text = "Topi Hub Scripts"
+Title.Text = "JVC Scripts"
 Title.TextColor3 = Color3.fromRGB(110, 231, 183)
 Title.Font = Enum.Font.GothamBold
 Title.TextSize = 20
@@ -101,7 +97,7 @@ HeaderLine.BackgroundColor3 = Color3.fromRGB(42, 47, 61)
 HeaderLine.BorderSizePixel = 0
 HeaderLine.Parent = Main
 
--- Scroll list
+-- Scroll
 local Scroll = Instance.new("ScrollingFrame")
 Scroll.Size = UDim2.new(1, -40, 1, -80)
 Scroll.Position = UDim2.new(0, 20, 0, 68)
@@ -118,9 +114,64 @@ ListLayout.Padding = UDim.new(0, 10)
 ListLayout.SortOrder = Enum.SortOrder.LayoutOrder
 ListLayout.Parent = Scroll
 
--- ===== MODAL XEM SCRIPT =====
+-- ===== TOAST =====
+local Toast = Instance.new("TextLabel")
+Toast.Size = UDim2.new(0, 320, 0, 40)
+Toast.Position = UDim2.new(0.5, -160, 1, -70)
+Toast.BackgroundColor3 = Color3.fromRGB(31, 41, 55)
+Toast.Text = ""
+Toast.TextColor3 = Color3.fromRGB(241, 245, 249)
+Toast.Font = Enum.Font.GothamMedium
+Toast.TextSize = 13
+Toast.Visible = false
+Toast.ZIndex = 50
+Toast.Parent = ScreenGui
+Instance.new("UICorner", Toast).CornerRadius = UDim.new(0, 10)
+
+local toastToken = 0
+local function showToast(msg)
+    toastToken = toastToken + 1
+    local myToken = toastToken
+    Toast.Text = msg
+    Toast.Visible = true
+    task.delay(2.5, function()
+        if toastToken == myToken then Toast.Visible = false end
+    end)
+end
+
+-- ===== TẢI + CHẠY SCRIPT TỪ RAW LINK =====
+local function fetchScript(url)
+    local ok, res = pcall(function()
+        return game:HttpGet(url, true)
+    end)
+    if ok and type(res) == "string" and #res > 0 then
+        return res
+    end
+    return nil, ok and "Nội dung rỗng" or tostring(res)
+end
+
+local function runScript(url, name)
+    showToast("Đang tải " .. name .. "...")
+    local code, err = fetchScript(url)
+    if not code then
+        showToast("❌ Lỗi tải " .. name .. ": " .. tostring(err))
+        return
+    end
+    local fn, compileErr = loadstring(code)
+    if not fn then
+        showToast("❌ Lỗi compile " .. name .. ": " .. tostring(compileErr))
+        return
+    end
+    local ok, runErr = pcall(fn)
+    if ok then
+        showToast("✅ Đã chạy " .. name)
+    else
+        showToast("❌ Lỗi khi chạy " .. name .. ": " .. tostring(runErr))
+    end
+end
+
+-- ===== MODAL XEM CODE (tùy chọn) =====
 local Modal = Instance.new("Frame")
-Modal.Name = "Modal"
 Modal.Size = UDim2.new(0, 560, 0, 420)
 Modal.Position = UDim2.new(0.5, -280, 0.5, -210)
 Modal.BackgroundColor3 = Color3.fromRGB(20, 22, 31)
@@ -130,11 +181,7 @@ Modal.Active = true
 Modal.Draggable = true
 Modal.ZIndex = 10
 Modal.Parent = ScreenGui
-
-local ModalCorner = Instance.new("UICorner")
-ModalCorner.CornerRadius = UDim.new(0, 14)
-ModalCorner.Parent = Modal
-
+Instance.new("UICorner", Modal).CornerRadius = UDim.new(0, 14)
 local ModalStroke = Instance.new("UIStroke")
 ModalStroke.Color = Color3.fromRGB(42, 47, 61)
 ModalStroke.Thickness = 1
@@ -187,7 +234,7 @@ local ScriptText = Instance.new("TextLabel")
 ScriptText.Size = UDim2.new(1, -20, 0, 0)
 ScriptText.Position = UDim2.new(0, 10, 0, 10)
 ScriptText.BackgroundTransparency = 1
-ScriptText.Text = "Đang tải..."
+ScriptText.Text = ""
 ScriptText.TextColor3 = Color3.fromRGB(201, 209, 224)
 ScriptText.Font = Enum.Font.Code
 ScriptText.TextSize = 13
@@ -210,9 +257,21 @@ CopyBtn.ZIndex = 11
 CopyBtn.Parent = Modal
 Instance.new("UICorner", CopyBtn).CornerRadius = UDim.new(0, 8)
 
+local RunBtn = Instance.new("TextButton")
+RunBtn.Size = UDim2.new(0, 90, 0, 34)
+RunBtn.Position = UDim2.new(1, -250, 1, -44)
+RunBtn.BackgroundColor3 = Color3.fromRGB(34, 197, 94)
+RunBtn.Text = "Chạy"
+RunBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+RunBtn.Font = Enum.Font.GothamBold
+RunBtn.TextSize = 13
+RunBtn.ZIndex = 11
+RunBtn.Parent = Modal
+Instance.new("UICorner", RunBtn).CornerRadius = UDim.new(0, 8)
+
 local CloseBtn2 = Instance.new("TextButton")
 CloseBtn2.Size = UDim2.new(0, 90, 0, 34)
-CloseBtn2.Position = UDim2.new(1, -250, 1, -44)
+CloseBtn2.Position = UDim2.new(1, -350, 1, -44)
 CloseBtn2.BackgroundColor3 = Color3.fromRGB(35, 39, 51)
 CloseBtn2.Text = "Đóng"
 CloseBtn2.TextColor3 = Color3.fromRGB(201, 209, 224)
@@ -222,69 +281,41 @@ CloseBtn2.ZIndex = 11
 CloseBtn2.Parent = Modal
 Instance.new("UICorner", CloseBtn2).CornerRadius = UDim.new(0, 8)
 
--- ===== TOAST =====
-local Toast = Instance.new("TextLabel")
-Toast.Size = UDim2.new(0, 260, 0, 40)
-Toast.Position = UDim2.new(0.5, -130, 1, -60)
-Toast.BackgroundColor3 = Color3.fromRGB(31, 41, 55)
-Toast.Text = ""
-Toast.TextColor3 = Color3.fromRGB(241, 245, 249)
-Toast.Font = Enum.Font.GothamMedium
-Toast.TextSize = 13
-Toast.Visible = false
-Toast.ZIndex = 50
-Toast.Parent = ScreenGui
-Instance.new("UICorner", Toast).CornerRadius = UDim.new(0, 10)
+local currentCode = ""
+local currentUrl = ""
+local currentName = ""
 
-local toastToken = 0
-local function showToast(msg)
-    toastToken = toastToken + 1
-    local myToken = toastToken
-    Toast.Text = msg
-    Toast.Visible = true
-    task.delay(2, function()
-        if toastToken == myToken then
-            Toast.Visible = false
+local function closeModal()
+    Modal.Visible = false
+    currentCode = ""
+end
+
+local function openPreview(s)
+    ModalTitle.Text = s.name
+    ScriptText.Text = "Đang tải..."
+    ScriptBox.CanvasPosition = Vector2.new(0, 0)
+    currentCode = ""
+    currentUrl = s.url
+    currentName = s.name
+    Modal.Visible = true
+    task.spawn(function()
+        local code, err = fetchScript(s.url)
+        if code then
+            currentCode = code
+            ScriptText.Text = code
+        else
+            ScriptText.Text = "❌ Không thể tải:\n" .. tostring(err)
         end
     end)
 end
 
--- ===== STATE =====
-local currentScriptText = ""
-
-local function closeModal()
-    Modal.Visible = false
-    currentScriptText = ""
-    CopyBtn.Text = "Copy script"
-end
-
-local function openScript(scriptData)
-    ModalTitle.Text = scriptData.name
-    ScriptText.Text = "Đang tải..."
-    ScriptBox.CanvasPosition = Vector2.new(0, 0)
-    currentScriptText = ""
-    CopyBtn.Text = "Copy script"
-    Modal.Visible = true
-
-    local ok, err = pcall(function()
-        local res = game:HttpGet(scriptData.url, true)
-        currentScriptText = res
-        ScriptText.Text = res
-    end)
-    if not ok then
-        ScriptText.Text = "❌ Không thể tải script:\n" .. tostring(err)
-    end
-end
-
 -- ===== TẠO CARD =====
 for i, s in ipairs(scripts) do
-    local Card = Instance.new("TextButton")
+    local Card = Instance.new("Frame")
     Card.Name = "Card_" .. i
     Card.Size = UDim2.new(1, -10, 0, 62)
     Card.BackgroundColor3 = Color3.fromRGB(26, 29, 39)
     Card.BorderSizePixel = 0
-    Card.Text = ""
-    Card.AutoButtonColor = false
     Card.Parent = Scroll
     Instance.new("UICorner", Card).CornerRadius = UDim.new(0, 10)
 
@@ -303,7 +334,7 @@ for i, s in ipairs(scripts) do
     Icon.Parent = Card
 
     local Name = Instance.new("TextLabel")
-    Name.Size = UDim2.new(1, -70, 0, 20)
+    Name.Size = UDim2.new(1, -170, 0, 20)
     Name.Position = UDim2.new(0, 52, 0, 10)
     Name.BackgroundTransparency = 1
     Name.Text = s.name
@@ -314,7 +345,7 @@ for i, s in ipairs(scripts) do
     Name.Parent = Card
 
     local Desc = Instance.new("TextLabel")
-    Desc.Size = UDim2.new(1, -70, 0, 18)
+    Desc.Size = UDim2.new(1, -170, 0, 18)
     Desc.Position = UDim2.new(0, 52, 0, 30)
     Desc.BackgroundTransparency = 1
     Desc.Text = s.desc
@@ -324,7 +355,31 @@ for i, s in ipairs(scripts) do
     Desc.TextXAlignment = Enum.TextXAlignment.Left
     Desc.Parent = Card
 
-    -- Hover
+    -- Nút Chạy (tải raw + loadstring)
+    local RunButton = Instance.new("TextButton")
+    RunButton.Size = UDim2.new(0, 64, 0, 28)
+    RunButton.Position = UDim2.new(1, -140, 0.5, -14)
+    RunButton.BackgroundColor3 = Color3.fromRGB(34, 197, 94)
+    RunButton.Text = "Chạy"
+    RunButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+    RunButton.Font = Enum.Font.GothamBold
+    RunButton.TextSize = 12
+    RunButton.Parent = Card
+    Instance.new("UICorner", RunButton).CornerRadius = UDim.new(0, 6)
+
+    -- Nút Copy
+    local CopyButton = Instance.new("TextButton")
+    CopyButton.Size = UDim2.new(0, 64, 0, 28)
+    CopyButton.Position = UDim2.new(1, -70, 0.5, -14)
+    CopyButton.BackgroundColor3 = Color3.fromRGB(59, 130, 246)
+    CopyButton.Text = "Copy"
+    CopyButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+    CopyButton.Font = Enum.Font.GothamBold
+    CopyButton.TextSize = 12
+    CopyButton.Parent = Card
+    Instance.new("UICorner", CopyButton).CornerRadius = UDim.new(0, 6)
+
+    -- Hover card
     Card.MouseEnter:Connect(function()
         CardStroke.Color = Color3.fromRGB(59, 130, 246)
         Card.BackgroundColor3 = Color3.fromRGB(32, 36, 48)
@@ -334,12 +389,45 @@ for i, s in ipairs(scripts) do
         Card.BackgroundColor3 = Color3.fromRGB(26, 29, 39)
     end)
 
-    Card.MouseButton1Click:Connect(function()
-        openScript(s)
+    -- Nhấn vào thân card = xem code
+    local CardClick = Instance.new("TextButton")
+    CardClick.Size = UDim2.new(1, -140, 1, 0)
+    CardClick.BackgroundTransparency = 1
+    CardClick.Text = ""
+    CardClick.Parent = Card
+    CardClick.MouseButton1Click:Connect(function()
+        openPreview(s)
+    end)
+
+    -- Nút Chạy: tải raw + chạy luôn
+    RunButton.MouseButton1Click:Connect(function()
+        task.spawn(function()
+            runScript(s.url, s.name)
+        end)
+    end)
+
+    -- Nút Copy: tải raw + copy clipboard
+    CopyButton.MouseButton1Click:Connect(function()
+        task.spawn(function()
+            showToast("Đang tải " .. s.name .. " để copy...")
+            local code, err = fetchScript(s.url)
+            if not code then
+                showToast("❌ Lỗi tải: " .. tostring(err))
+                return
+            end
+            local ok = pcall(function()
+                setclipboard(code)
+            end)
+            if ok then
+                showToast("✅ Đã copy " .. s.name)
+            else
+                showToast("❌ Executor không hỗ trợ setclipboard")
+            end
+        end)
     end)
 end
 
--- ===== EVENTS =====
+-- ===== EVENTS MODAL =====
 CloseBtn.MouseButton1Click:Connect(function()
     ScreenGui:Destroy()
 end)
@@ -347,26 +435,40 @@ end)
 ModalClose.MouseButton1Click:Connect(closeModal)
 CloseBtn2.MouseButton1Click:Connect(closeModal)
 
-CopyBtn.MouseButton1Click:Connect(function()
-    if currentScriptText == "" then
-        showToast("Chưa có script để copy")
+RunBtn.MouseButton1Click:Connect(function()
+    if currentCode == "" then
+        showToast("Chưa có code để chạy")
         return
     end
-    local ok = pcall(function()
-        setclipboard(currentScriptText)
-    end)
+    local fn, compileErr = loadstring(currentCode)
+    if not fn then
+        showToast("❌ Lỗi compile: " .. tostring(compileErr))
+        return
+    end
+    local ok, runErr = pcall(fn)
     if ok then
-        showToast("Đã copy script vào clipboard ✓")
-        CopyBtn.Text = "Đã copy ✓"
-        task.delay(1.5, function()
-            CopyBtn.Text = "Copy script"
-        end)
+        showToast("✅ Đã chạy " .. currentName)
     else
-        showToast("Không thể copy (executor không hỗ trợ setclipboard)")
+        showToast("❌ Lỗi chạy: " .. tostring(runErr))
     end
 end)
 
--- Phím tắt đóng modal: RightShift
+CopyBtn.MouseButton1Click:Connect(function()
+    if currentCode == "" then
+        showToast("Chưa có code để copy")
+        return
+    end
+    local ok = pcall(function()
+        setclipboard(currentCode)
+    end)
+    if ok then
+        showToast("✅ Đã copy " .. currentName)
+    else
+        showToast("❌ Executor không hỗ trợ setclipboard")
+    end
+end)
+
+-- Phím tắt RightShift
 UserInputService.InputBegan:Connect(function(input, processed)
     if processed then return end
     if input.KeyCode == Enum.KeyCode.RightShift then
@@ -378,4 +480,4 @@ UserInputService.InputBegan:Connect(function(input, processed)
     end
 end)
 
-showToast("Topi Hub đã sẵn sàng ✓")
+showToast("daykitsjvc Hub đã sẵn sàng ✓")
