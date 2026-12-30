@@ -14,6 +14,7 @@ local scripts = {
     { name = "winnex hub",     desc = "Sea events, race v4",           icon = "🌐", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/winnex_hub" },
     { name = "noen teddy",     desc = "50 bug",                        icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/teddy-noen.lua" },
     { name = "rjs hub",        desc = "auto levi",                     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/rjs-levi.lua" },
+    { name = "YIN hub",        desc = "menu tma",                      icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/yin-hub.lua" },
     { name = "kasumi hub",     desc = "realkid crack",                 icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/kasumihub.lua" },
     { name = "chilli hub",     desc = "support 5 game",                icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/chilli.lua" },
     { name = "t rex hub",      desc = "KAITUN",                        icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/trex-kaitun.lua" },
