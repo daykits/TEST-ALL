@@ -8,12 +8,13 @@ local CoreGui = game:GetService("CoreGui")
 
 -- ===== DANH SÁCH SCRIPT =====
 local scripts = {
-    { name = "topi hub",       desc = "Auto farm, ESP, teleport",      icon = "⚔️", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykitstopi.lua" },
-    { name = "moon prime",     desc = "Combat, aimbot, visuals",       icon = "⚡", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/moon-prime.lua" },
-    { name = "banana",         desc = "Fruit farm, raid",              icon = "👑", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykits_banana.lua" },
+    { name = "topi hub",       desc = "Auto farm, ESP, teleport",      icon = "🌐", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykitstopi.lua" },
+    { name = "moon prime",     desc = "Combat, aimbot, visuals",       icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/moon-prime.lua" },
+    { name = "banana",         desc = "Fruit farm, raid",              icon = "🌐", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/daykits_banana.lua" },
     { name = "winnex hub",     desc = "Sea events, race v4",           icon = "🌐", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/winnex_hub" },
     { name = "noen teddy",     desc = "50 bug",                        icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/teddy-noen.lua" },
     { name = "rjs hub",        desc = "auto levi",                     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/rjs-levi.lua" },
+    { name = "ngu hub",        desc = "nhu cc",                        icon = "🌐", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/cachub.lua" },
     { name = "YIN hub",        desc = "menu tma",                      icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/yin-hub.lua" },
     { name = "kasumi hub",     desc = "realkid crack",                 icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/kasumihub.lua" },
     { name = "chilli hub",     desc = "support 5 game",                icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/chilli.lua" },
@@ -33,8 +34,8 @@ local scripts = {
     { name = "quantum hub",    desc = "premium nokey",                 icon = "🌐", url = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/quantum-premium.lua" },
     { name = "zen hub",        desc = "gen z",                         icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/zen-hub.lua" },
     { name = "daykits kaitun", desc = "KAITUN LEVER,AUTO CDK",         icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/daykits-kaitun.lua" },
-    { name = "bacon hub",      desc = "Auto quest, daily rewards",     icon = "🏷️", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/bacon.hub" },
-    { name = "daykits hop",    desc = "Boss hop, auto hop",            icon = "👁️", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/sua-file-loi.lua" },
+    { name = "bacon hub",      desc = "Auto quest, daily rewards",     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/bacon.hub" },
+    { name = "daykits hop",    desc = "Boss hop, auto hop",            icon = "🌐", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/sua-file-loi.lua" },
 }
 
 -- ===== XÓA UI CŨ =====
