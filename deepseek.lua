@@ -1,6 +1,7 @@
 -- JVC Hub Script List UI (Lua / Roblox Executor)
 -- Nhấn thẻ = tải raw link + chạy luôn (loadstring)
 -- Có nút Copy script trên từng thẻ
+--by deepseek
 
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
@@ -22,6 +23,7 @@ local scripts = {
     { name = "VAPE HUB",       desc = "AUTO BOUNTY",                   icon = "🌐", url = "https://raw.githubusercontent.com/daykits/roblox-scripts/refs/heads/main/auto_bounty_BF.lua" },
     { name = "redz hub",       desc = "menu redz",                     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/TEST-ALL/refs/heads/main/redz.lua" },
     { name = "lociuos hub",    desc = "menu find fruit",               icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/locious-findfruit.lua" },
+    { name = "night find ",    desc = "find fruit cuc ba",             icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/night-findfruit.lua" },
     { name = "realkid hop",    desc = "menu hop",                      icon = "🌐", url = "https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/realkid-hop.lua" },
     { name = "teddy hop",      desc = "hop crack",                     icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/teddy-hop.lua" },
     { name = "teddy hub",      desc = "crack teddy",                   icon = "🌐", url = "https://raw.githubusercontent.com/daykits/deosua/refs/heads/main/tedy-deobf.lua" },
